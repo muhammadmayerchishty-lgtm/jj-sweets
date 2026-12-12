@@ -1,0 +1,1 @@
+export const confirmationMessage = 'Assalam o Alaikum {name}! JJ Sweets mein aapka order {id} confirm ho gaya hai. Total {total}. Hum aapka order ab ready kar rahe hain, thora intezar karein. Shukriya!'

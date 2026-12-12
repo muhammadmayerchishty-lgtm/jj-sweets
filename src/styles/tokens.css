@@ -1,0 +1,16 @@
+:root {
+  --emerald: #0F3D2E;
+  --emerald-deep: #0A2A20;
+  --gold: #D9A441;
+  --gold-light: #F0C878;
+  --cream: #FFF6E5;
+  --cocoa: #3B2314;
+  --strawberry: #C0394B;
+  --ink: #1B1511;
+  --muted: #7A6A5A;
+  --hairline: rgba(59, 35, 20, .14);
+  --font-heading: "Cormorant Garamond", Georgia, serif;
+  --font-ui: Inter, system-ui, sans-serif;
+  --font-urdu: "Noto Nastaliq Urdu", serif;
+  --u: 1px;
+}

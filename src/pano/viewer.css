@@ -1,0 +1,28 @@
+.pano{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0;margin:0;overflow:hidden;background:linear-gradient(#784926,#302619);color:var(--cream)}
+.pano canvas,.pano>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;touch-action:none;cursor:grab}
+.pano canvas:active{cursor:grabbing}
+.pano-logo,.pano>.pill,.pano-hint,.pano-picker,.hotspot{position:absolute;z-index:2}
+.pano-logo{left:24px;top:18px;width:68px}
+.pano>.pill{right:24px;top:24px}
+.pano>.pano-tilt{top:auto;bottom:70px}
+.pano-hint,.pano-picker{bottom:20px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#10251bde;padding:7px 15px;border-radius:22px}
+.pano-picker{bottom:120px}
+.hotspot,.story-action{border:1px solid var(--gold-light);background:#0a2a20ed;color:var(--cream);font-size:14px;min-height:44px;padding:8px 15px;border-radius:32px}
+.hotspot{top:0;left:0;white-space:nowrap}
+.hotspot:before{content:'';display:inline-block;width:10px;height:10px;border-radius:50%;border:2px solid var(--gold-light);margin-right:8px;animation:ring 2s infinite}
+@keyframes ring{50%{transform:scale(1.4);opacity:.55}}
+.pano-still[open]{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px}
+.pano-still .hotspot{position:relative}
+.story-action{position:absolute;z-index:3;left:5%;bottom:8%}
+.story-bell{position:absolute;top:0;left:0;z-index:3;border:0;border-radius:50%;background:var(--gold-light);width:44px;height:44px;color:var(--emerald-deep)}
+.scene-pill{font-size:12px;padding-inline:8px;white-space:nowrap;color:var(--emerald)}
+@media(min-width:821px){.pano-tilt{display:none}}
+@media(max-width:820px){.story-action{top:74px;bottom:auto}.scene-pill{display:none}}
+.story-flash.whip{background:linear-gradient(90deg,#ffe6a42e,transparent,#ffe6a42e);backdrop-filter:blur(9px);z-index:1}
+@media(max-width:1100px){.scene-pill{display:none}}
+
+.pano-controls:not([hidden]){position:absolute;bottom:22px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;z-index:3}
+.pano-controls .pano-hint{position:static;transform:none;margin:0;font-size:14px}
+.pano-controls button{font-size:20px;min-width:44px;padding:8px}
+.story-still .tour-launch{left:5.5%;right:auto;bottom:7%}
+@media(prefers-reduced-motion:reduce){.hotspot:before{animation:none}}
